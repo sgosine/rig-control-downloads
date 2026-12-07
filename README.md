@@ -4,7 +4,7 @@ Rig Control is a virtual camera-motion rehearsal app for edelkrone rigs. Assembl
 
 ## Download
 
-[Download Rig Control Desktop Preview 0.1.0](https://github.com/sgosine/rig-control-downloads/releases/tag/desktop-preview-0.1.0)
+[Download the latest Rig Control Desktop Preview](https://github.com/sgosine/rig-control-downloads/releases/latest)
 
 Requires an Apple silicon Mac running macOS 14 or later. An Xbox controller is optional. No edelkrone hardware is required for the desktop rehearsal preview.
 
