@@ -13,3 +13,9 @@ Requires an Apple silicon Mac running macOS 14 or later. An Xbox controller is o
 3. Save the Scene or use **Export take** when you want to keep the choreography as a Shot Package.
 
 This preview drives the simulated rig. The iPhone and iPad operator app is used separately for powered-device workflows.
+
+## RIg Kontrol support
+
+Use [the issue tracker](https://github.com/sgosine/rig-control-downloads/issues) for help with the iPhone, iPad, Watch, or Mac app. Include your app and OS versions and keep private recordings and credentials out of public issues.
+
+[Privacy policy](PRIVACY.md)
